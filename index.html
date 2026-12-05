@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- saved from url=(0100)file:///Users/kimjoonyoung/Documents/Codex/2026-12-05/prd-github-supabase-vercel/outputs/survey.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f5f1">
+  <title>북한 디저트 설문</title>
+  <style>
+    :root{color-scheme:light;--bg:#f7f5f1;--surface:#fffefa;--ink:#19253b;--muted:#687386;--line:#e8e3dc;--blue:#83c4dc;--red:#d94e5c;--magenta:#b34480;--gold:#d3a64f;--shadow:0 12px 32px rgba(37,49,66,.06)}
+    @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#151b25;--surface:#202937;--ink:#f2f1ed;--muted:#aab4c2;--line:#364252;--blue:#75b9d0;--red:#ef7880;--magenta:#d77bad;--gold:#e3bd6e;--shadow:0 12px 32px rgba(0,0,0,.16)}}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif}.topline{height:5px;background:linear-gradient(90deg,var(--blue) 0 35%,var(--red) 35% 53%,var(--magenta) 53% 70%,var(--gold) 70%)}.wrap{width:min(760px,calc(100% - 28px));margin:auto}header{padding:30px 0 20px}.brand{color:var(--muted);font-size:13px;font-weight:700}h1{margin:12px 0 6px;font-size:clamp(28px,6vw,38px);line-height:1.2;letter-spacing:-.04em}.lede{margin:0;color:var(--muted)}.privacy{margin-top:14px;padding:11px 13px;border-radius:12px;background:color-mix(in srgb,var(--blue) 12%,var(--surface));font-size:13px}.progress-wrap{position:sticky;top:0;z-index:2;padding:10px 0;background:var(--bg)}.progress-label{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:5px}.progress{height:6px;background:var(--line);border-radius:8px;overflow:hidden}.progress div{height:100%;width:0;background:var(--magenta);transition:width .15s}.card{padding:20px;margin:12px 0;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}fieldset{border:0;padding:0;margin:0}legend{padding:0;margin-bottom:12px;font-size:17px;font-weight:750}.hint{font-size:12px;color:var(--muted);font-weight:450}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}.choice{position:relative}.choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.choice span{display:flex;align-items:center;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--surface);font-size:14px;cursor:pointer}.choice input:checked+span{border-color:var(--magenta);box-shadow:inset 0 0 0 1px var(--magenta);background:color-mix(in srgb,var(--magenta) 9%,var(--surface))}.choice input:focus-visible+span{outline:3px solid color-mix(in srgb,var(--blue) 70%,transparent);outline-offset:2px}.menu{padding:14px;margin-top:12px;border:1px solid var(--line);border-radius:13px}.menu h3{margin:0 0 10px}.menu label{display:block;margin:12px 0 5px;font-size:13px;font-weight:650}.select,input[type=email],textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}.select:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:1px}textarea{resize:vertical;min-height:95px}.counter{font-size:12px;color:var(--muted);text-align:right}.actions{padding:8px 0 30px}button{width:100%;padding:14px;border:0;border-radius:12px;background:var(--navy,#263954);color:white;font:inherit;font-weight:750;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}.message{margin-top:12px;padding:13px;border-radius:12px;display:none}.message.error{display:block;background:color-mix(in srgb,var(--red) 12%,var(--surface));border:1px solid var(--red)}.message.success{display:block;background:color-mix(in srgb,var(--blue) 14%,var(--surface));border:1px solid var(--blue)}footer{padding:20px 0 30px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}a{color:inherit}@media(max-width:440px){.card{padding:16px}.choices{grid-template-columns:repeat(2,minmax(0,1fr))}.choice span{font-size:13px;padding:9px;min-height:48px}}
+  </style>
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+  <div class="wrap">
+    <header>
+      <div class="brand">🇰🇵 북한 디저트 시장성 검증 설문</div>
+      <h1>북한 디저트에 대해<br>어떻게 생각하시나요?</h1>
+      <p class="lede">2~3분 정도 걸립니다. 편하게 생각을 들려주세요.</p>
+      <div class="privacy">설문 응답은 이메일과 연결되지 않아요. 이번 페이지는 설문 답변만 저장합니다.</div>
+    </header>
+    <div class="progress-wrap" aria-label="설문 진행 상황"><div class="progress-label"><span>필수 질문 응답</span><span id="progressText">0 / 9</span></div><div class="progress"><div id="progressBar"></div></div></div>
+    <form id="surveyForm">
+      <section class="card"><fieldset><legend>1. 연령대</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="age" value="20~24세"><span>20~24세</span></label><label class="choice"><input type="radio" name="age" value="25~29세"><span>25~29세</span></label><label class="choice"><input type="radio" name="age" value="30~34세"><span>30~34세</span></label><label class="choice"><input type="radio" name="age" value="35세 이상"><span>35세 이상</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>2. 현재 거주 지역</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="area" value="서울"><span>서울</span></label><label class="choice"><input type="radio" name="area" value="경기·인천"><span>경기·인천</span></label><label class="choice"><input type="radio" name="area" value="광역시"><span>광역시</span></label><label class="choice"><input type="radio" name="area" value="그 외 지역"><span>그 외 지역</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>3. 디저트를 얼마나 자주 구매하시나요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="freq" value="주 2회 이상"><span>주 2회 이상</span></label><label class="choice"><input type="radio" name="freq" value="주 1회 정도"><span>주 1회 정도</span></label><label class="choice"><input type="radio" name="freq" value="월 1~3회"><span>월 1~3회</span></label><label class="choice"><input type="radio" name="freq" value="거의 구매하지 않음"><span>거의 구매하지 않음</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>4. 한 달 디저트 지출은 어느 정도인가요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="spend" value="1만원 미만"><span>1만원 미만</span></label><label class="choice"><input type="radio" name="spend" value="1만~3만원"><span>1만~3만원</span></label><label class="choice"><input type="radio" name="spend" value="3만~5만원"><span>3만~5만원</span></label><label class="choice"><input type="radio" name="spend" value="5만원 이상"><span>5만원 이상</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>5. 인스타그램에서 디저트를 보고 구매한 적이 있나요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="insta" value="있음"><span>있어요</span></label><label class="choice"><input type="radio" name="insta" value="없음"><span>없어요</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>6. 북한 디저트에 대해 들어본 적 있나요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="aware" value="잘 알고 있음"><span>잘 알고 있어요</span></label><label class="choice"><input type="radio" name="aware" value="이름만 들어봄"><span>이름만 들어봤어요</span></label><label class="choice"><input type="radio" name="aware" value="처음 들음"><span>처음 들어요</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>7. 북한 디저트에 얼마나 관심이 있나요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="interest" value="1"><span>1 · 전혀 없음</span></label><label class="choice"><input type="radio" name="interest" value="2"><span>2 · 별로 없음</span></label><label class="choice"><input type="radio" name="interest" value="3"><span>3 · 보통</span></label><label class="choice"><input type="radio" name="interest" value="4"><span>4 · 관심 있음</span></label><label class="choice"><input type="radio" name="interest" value="5"><span>5 · 매우 관심</span></label>
+      </div></fieldset></section>
+      <section class="card"><fieldset><legend>8. 메뉴별로 평가해 주세요 <span class="hint">(각 항목 필수)</span></legend><div id="menus"><section class="menu"><h3>백살구단묵</h3><div class="hint">백살구의 산뜻한 맛을 담은 단묵</div><label for="apricot_like">먹어보고 싶은 정도</label><select required="" class="select" id="apricot_like" name="apricot_like"><option value="">선택해 주세요</option><option value="1">1 · 전혀 먹고 싶지 않음</option><option value="2">2 · 별로 먹고 싶지 않음</option><option value="3">3 · 보통</option><option value="4">4 · 먹어보고 싶음</option><option value="5">5 · 매우 먹어보고 싶음</option></select><label for="apricot_buy">구매 의향</label><select required="" class="select" id="apricot_buy" name="apricot_buy"><option value="">선택해 주세요</option><option value="꼭 구매하고 싶음">꼭 구매하고 싶음</option><option value="기회가 되면 구매">기회가 되면 구매</option><option value="잘 모르겠음">잘 모르겠음</option><option value="구매하고 싶지 않음">구매하고 싶지 않음</option></select></section><section class="menu"><h3>들쭉단묵</h3><div class="hint">들쭉의 새콤달콤한 풍미를 담은 단묵</div><label for="deulchuk_like">먹어보고 싶은 정도</label><select required="" class="select" id="deulchuk_like" name="deulchuk_like"><option value="">선택해 주세요</option><option value="1">1 · 전혀 먹고 싶지 않음</option><option value="2">2 · 별로 먹고 싶지 않음</option><option value="3">3 · 보통</option><option value="4">4 · 먹어보고 싶음</option><option value="5">5 · 매우 먹어보고 싶음</option></select><label for="deulchuk_buy">구매 의향</label><select required="" class="select" id="deulchuk_buy" name="deulchuk_buy"><option value="">선택해 주세요</option><option value="꼭 구매하고 싶음">꼭 구매하고 싶음</option><option value="기회가 되면 구매">기회가 되면 구매</option><option value="잘 모르겠음">잘 모르겠음</option><option value="구매하고 싶지 않음">구매하고 싶지 않음</option></select></section><section class="menu"><h3>배구이</h3><div class="hint">구운 배의 은은한 단맛을 살린 디저트</div><label for="pear_like">먹어보고 싶은 정도</label><select required="" class="select" id="pear_like" name="pear_like"><option value="">선택해 주세요</option><option value="1">1 · 전혀 먹고 싶지 않음</option><option value="2">2 · 별로 먹고 싶지 않음</option><option value="3">3 · 보통</option><option value="4">4 · 먹어보고 싶음</option><option value="5">5 · 매우 먹어보고 싶음</option></select><label for="pear_buy">구매 의향</label><select required="" class="select" id="pear_buy" name="pear_buy"><option value="">선택해 주세요</option><option value="꼭 구매하고 싶음">꼭 구매하고 싶음</option><option value="기회가 되면 구매">기회가 되면 구매</option><option value="잘 모르겠음">잘 모르겠음</option><option value="구매하고 싶지 않음">구매하고 싶지 않음</option></select></section></div></fieldset></section>
+      <section class="card"><fieldset><legend>9. 컵 디저트 약 150g의 적정 가격은 얼마인가요?</legend><div class="choices">
+        <label class="choice"><input required="" type="radio" name="price" value="3,000원 미만"><span>3,000원 미만</span></label><label class="choice"><input type="radio" name="price" value="3,000~3,900원"><span>3,000~3,900원</span></label><label class="choice"><input type="radio" name="price" value="4,000~4,900원"><span>4,000~4,900원</span></label><label class="choice"><input type="radio" name="price" value="5,000~5,900원"><span>5,000~5,900원</span></label><label class="choice"><input type="radio" name="price" value="6,000원 이상"><span>6,000원 이상</span></label>
+      </div></fieldset></section>
+      <section class="card"><label for="comment"><strong>10. 더 하고 싶은 말이 있나요?</strong> <span class="hint">(선택)</span></label><textarea id="comment" name="comment" maxlength="500" placeholder="의견을 자유롭게 적어주세요."></textarea><div class="counter"><span id="count">0</span> / 500</div></section>
+      <div class="actions"><button id="submitButton" type="submit" disabled="">설문 제출하기</button><div id="message" class="message" role="status" aria-live="polite"></div></div>
+    </form>
+    <footer><a href="file:///Users/kimjoonyoung/Documents/Codex/2026-12-05/prd-github-supabase-vercel/outputs/privacy.html">개인정보 처리방침</a> · <a href="file:///Users/kimjoonyoung/Documents/Codex/2026-12-05/prd-github-supabase-vercel/outputs/index.html">결과 화면 예시 보기</a></footer>
+  </div>
+  <script>
+    // 브라우저용 공개 키입니다. 데이터베이스 서비스 권한 키는 절대 여기에 넣지 않습니다.
+    const SUPABASE_URL = "https://zdwqkafkhdyrmnxidnvj.supabase.co";
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_syTMq3o-u1GALf3vo8uHGw_RWVKHw-O";
+    const form = document.querySelector("#surveyForm");
+    const menus = [
+      ["apricot", "백살구단묵", "백살구의 산뜻한 맛을 담은 단묵"],
+      ["deulchuk", "들쭉단묵", "들쭉의 새콤달콤한 풍미를 담은 단묵"],
+      ["pear", "배구이", "구운 배의 은은한 단맛을 살린 디저트"]
+    ];
+    const menuHost = document.querySelector("#menus");
+    for (const [key, title, description] of menus) {
+      const section = document.createElement("section");
+      section.className = "menu";
+      section.innerHTML = `<h3>${title}</h3><div class="hint">${description}</div><label for="${key}_like">먹어보고 싶은 정도</label><select required class="select" id="${key}_like" name="${key}_like"><option value="">선택해 주세요</option><option value="1">1 · 전혀 먹고 싶지 않음</option><option value="2">2 · 별로 먹고 싶지 않음</option><option value="3">3 · 보통</option><option value="4">4 · 먹어보고 싶음</option><option value="5">5 · 매우 먹어보고 싶음</option></select><label for="${key}_buy">구매 의향</label><select required class="select" id="${key}_buy" name="${key}_buy"><option value="">선택해 주세요</option><option value="꼭 구매하고 싶음">꼭 구매하고 싶음</option><option value="기회가 되면 구매">기회가 되면 구매</option><option value="잘 모르겠음">잘 모르겠음</option><option value="구매하고 싶지 않음">구매하고 싶지 않음</option></select>`;
+      menuHost.append(section);
+    }
+    const requiredGroups = [
+      ["age"], ["area"], ["freq"], ["spend"], ["insta"], ["aware"], ["interest"],
+      ["apricot_like", "apricot_buy", "deulchuk_like", "deulchuk_buy", "pear_like", "pear_buy"], ["price"]
+    ];
+    const completed = () => requiredGroups.filter(group => group.every(name => form.elements[name].value !== "")).length;
+    const updateProgress = () => {
+      const done = completed();
+      document.querySelector("#progressText").textContent = `${done} / ${requiredGroups.length}`;
+      document.querySelector("#progressBar").style.width = `${done / requiredGroups.length * 100}%`;
+      document.querySelector("#submitButton").disabled = done !== requiredGroups.length;
+    };
+    form.addEventListener("change", updateProgress);
+    document.querySelector("#comment").addEventListener("input", event => document.querySelector("#count").textContent = event.target.value.length);
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const button = document.querySelector("#submitButton");
+      const message = document.querySelector("#message");
+      button.disabled = true;
+      button.textContent = "저장 중…";
+      message.className = "message";
+      const data = Object.fromEntries(new FormData(form).entries());
+      data.interest = Number(data.interest);
+      for (const key of ["apricot_like", "deulchuk_like", "pear_like"]) data[key] = Number(data[key]);
+      data.comment = data.comment || "";
+      try {
+        const response = await fetch(`${SUPABASE_URL}/rest/v1/responses`, {
+          method: "POST",
+          headers: {"apikey": SUPABASE_PUBLISHABLE_KEY, "Content-Type": "application/json", "Prefer": "return=minimal"},
+          body: JSON.stringify(data)
+        });
+        if (!response.ok) throw new Error(`저장 오류 (${response.status})`);
+        form.innerHTML = `<section class="card"><h2>응답을 보내주셔서 고맙습니다!</h2><p>설문 답변이 저장되었습니다. 이메일과는 별도 표에 보관됩니다.</p><a href="index.html">결과 화면 예시 보기</a></section>
+          <section class="card" id="emailCard"><h2>출시 소식을 이메일로 받을까요?</h2><p>아래 동의는 선택입니다. 동의하지 않아도 설문 응답에는 영향이 없습니다.</p>
+            <label for="contactEmail"><strong>이메일 주소</strong></label><input id="contactEmail" type="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
+            <label class="consent"><input id="privacyConsent" type="checkbox"><span><strong>개인정보 수집·이용에 동의합니다.</strong><br>출시 안내 발송을 위해 이메일을 수집합니다. 동의일로부터 최대 3년 보관한 뒤 자동 삭제합니다. 동의하지 않아도 설문 참여에는 불이익이 없습니다. <a href="privacy.html">자세한 내용</a></span></label>
+            <label class="consent"><input id="marketingConsent" type="checkbox"><span><strong>광고성 정보 수신에 동의합니다.</strong><br>출시 및 판매 관련 광고성 이메일을 받을 수 있습니다. 광고 이메일 발송은 별도 준비 후 시작됩니다.</span></label>
+            <label class="consent"><input id="transferConsent" type="checkbox"><span><strong>개인정보 국외 이전에 동의합니다.</strong><br>이메일과 동의 기록을 Supabase 데이터베이스와 Vercel 서버에서 처리합니다. 처리 지역은 싱가포르이며, 동의 시 암호화된 통신으로 전송됩니다. 목적과 보유 기간은 출시 안내 연락처 저장·관리, 동의일로부터 최대 3년입니다. 거부하면 이메일을 저장할 수 없지만 설문에는 참여할 수 있습니다. <a href="privacy.html">이전받는 곳과 자세한 내용</a></span></label>
+            <p class="hint">만 14세 미만은 이메일을 남길 수 없습니다.</p>
+            <button id="saveEmail" type="button">이메일 저장하기</button><button id="skipEmail" type="button" style="margin-top:8px;background:transparent;color:var(--ink);border:1px solid var(--line)">이메일 없이 마치기</button><p id="emailMessage" class="message" role="status" aria-live="polite"></p>
+          </section>`;
+        document.querySelector("#saveEmail").addEventListener("click", submitEmailContact);
+        document.querySelector("#skipEmail").addEventListener("click", () => {
+          document.querySelector("#emailCard").innerHTML = "<h2>고맙습니다!</h2><p>이메일은 입력하신 경우에도 저장하지 않았습니다.</p>";
+        });
+      } catch (error) {
+        message.className = "message error";
+        message.textContent = "응답을 저장하지 못했습니다. 입력 내용은 이 화면에 남아 있습니다. 잠시 후 다시 제출하거나, 설문 관리자에게 화면의 답변을 보내주세요.";
+        button.disabled = false;
+        button.textContent = "다시 제출하기";
+      }
+    });
+    async function submitEmailContact() {
+      const email = document.querySelector("#contactEmail");
+      const message = document.querySelector("#emailMessage");
+      if (!email.value.trim()) { email.setCustomValidity("이메일을 남기지 않으려면 ‘이메일 없이 마치기’를 선택해 주세요."); email.reportValidity(); email.setCustomValidity(""); return; }
+      if (!email.checkValidity()) { email.reportValidity(); return; }
+      const consents = {
+        consent_privacy: document.querySelector("#privacyConsent").checked,
+        consent_marketing: document.querySelector("#marketingConsent").checked,
+        consent_transfer: document.querySelector("#transferConsent").checked
+      };
+      if (Object.values(consents).some(value => !value)) {
+        message.className = "message error";
+        message.textContent = "이메일을 저장하려면 개인정보 수집·이용, 광고성 정보 수신, 국외 이전 동의가 모두 필요합니다. 원하지 않으면 ‘이메일 없이 마치기’를 선택해 주세요.";
+        return;
+      }
+      const button = document.querySelector("#saveEmail"); button.disabled = true; button.textContent = "저장 중…";
+      message.className = "message"; message.textContent = "";
+      try {
+        const response = await fetch("/api/email-consent", {
+          method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({email: email.value.trim(), ...consents})
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || "이메일을 저장하지 못했습니다.");
+        document.querySelector("#emailCard").innerHTML = "<h2>이메일 동의를 저장했습니다.</h2><p>주소는 설문 응답과 별도로 보관합니다. 메일 발송 기능은 아직 켜져 있지 않습니다.</p>";
+      } catch (error) {
+        message.className = "message error"; message.textContent = error.message;
+        button.disabled = false; button.textContent = "다시 시도";
+      }
+    }
+  </script>
+
+
+</body></html>
